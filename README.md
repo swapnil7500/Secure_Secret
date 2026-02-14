@@ -69,8 +69,9 @@
 Follow these steps to run the project locally.
 
 ### 1. Clone the Repository
-    git clone [https://github.com/Shrey42-dot/Secure-Secrets.git](https://github.com/Shrey42-dot/Secure-Secrets.git)
+    git clone [(https://github.com/swapnil7500/Secure_Secret).git](https://github.com/swapnil7500/Secure_Secret.git)
     cd Secure-Secrets
+   
 
 ### 2. Backend Setup
 Firstly 
@@ -125,4 +126,4 @@ The Project Structure of the project is
 This tool is designed for privacy and security. While we use industry-standard encryption (AES-GCM), users are responsible for the content they share. We do not (and cannot) moderate content due to the Zero-Knowledge architecture.
 
 ---
-<p align="center"> Made with ❤️ by <a href="https://www.google.com/search?q=https://github.com/Shrey42-dot">Shrey</a> </p>
+<p align="center"> Made with ❤️ by <a href="https://www.google.com/search?q=https://github.com/swapnil7500/Secure_Secret">Swapnil</a> </p>
